@@ -1,5 +1,5 @@
 This wiki contains pages helping you work set up your work space locally to work with the source-code as well as working with the MCU boards.
 
 * Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace) for a guide to setup your workspace.
-* Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Uploading-code-to-an-MCU-board-with-DFU) for a guide to upload software to the MCU boards. 
+* Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Uploading-code-to-an-MCU-board-with-DFU) for a guide to upload software to the MCU boards using DFU. 
 * Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Program-MCU-board-using-ST-link) for a guide to upload software to the MCU boards using an ST-link.
