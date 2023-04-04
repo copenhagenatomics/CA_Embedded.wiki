@@ -3,7 +3,9 @@ You will need the following to program a board successfully. Note there are mult
 
 * A serial monitor. This guide will use putty but you can use any Serial monitor you prefer. Installation link for [Windows](https://www.putty.org/) for [Arch Linux](https://archlinux.org/packages/extra/x86_64/putty/).
 * [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) to upload a .bin or .elf file to the MCU board.
+* A USB-C cable.
 
+## Physical setup
 This part of the guide explains how to connect to an STM32 MCU board and upload code to that board. 
 
 * Connect a given board with a USB-C cable and identify the port number, e.g. by using the device manager (on Windows). 
