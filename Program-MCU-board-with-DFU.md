@@ -12,7 +12,7 @@ This part of the guide explains how to connect to an STM32 MCU board and upload 
 * Open a connection to the board using a serial communications program, e.g. “putty” or “ArduinoIDE Serial Monitor”.
 
 ## Entering DFU mode
-Using putty, choose Serial connection, input the COM port number and a baud rate of 115200, as shown below. Press the “Open” button (red arrow):
+Using putty, choose Serial connection, input the COM port number (on Linux systems it is typically located at /dev/ttyACM0) and a baud rate of 115200, as shown below. Press the “Open” button (red arrow):
 
 ![image](https://user-images.githubusercontent.com/72007269/229776462-2c476f79-01b7-47a6-8e4a-6f4964efadd3.png)
 
