@@ -4,7 +4,7 @@ You will need the following to program a board successfully using an ST-link. Ty
 * A serial monitor. This guide will use putty but you can use any Serial monitor you prefer. Installation link for [Windows](https://www.putty.org/) for [Arch Linux](https://archlinux.org/packages/extra/x86_64/putty/).
 * [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) to upload a .bin or .elf file to the MCU board.
 * An ST-link.
-* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html)  (Normally included by STM32CubeProgrammer - only download if the 'Setup of STM32CubeProgrammer fails). 
+* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html)  (Normally included by STM32CubeProgrammer - only download if the 'Setup of STM32CubeProgrammer' section fails). 
 
 
 ## ST-link setup
