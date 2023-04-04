@@ -1,0 +1,43 @@
+# Setting up your workspace for make based STM32 projects
+
+## Pre-requisites
+* VS Code
+* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/downloads/-/gnu-rm) for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
+* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/) for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
+* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
+
+Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
+
+* `arm-none-eabi-gcc --version`
+* `openocd --version`
+* `make --version`
+
+## Setting up the VS Code workspace
+In VS Code the following extensions are needed to be able to run and debug projects.
+
+* C/C++
+* Cortex-Debug
+
+### In Windows
+You need to create an environment variable named `ARMGCC_DIR` in the user variables. This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
+
+<p align="center">
+  <img width="550" src="https://user-images.githubusercontent.com/118968234/229443135-d062ae34-370a-486c-9522-e6f3e9ce6e6f.png">
+</p>
+
+Then you need to add 3 elements into the user path variable: the `%ARMGCC_DIR%`defined before as well as the path to the bin directories of OpenOCD and Gnu.
+
+<p align="center">
+  <img width="550" src="https://user-images.githubusercontent.com/118968234/229443115-07a42107-29d5-47ad-9243-1d2696e6dd09.png">
+</p>
+
+## Running and building projects
+
+### Building projects
+For building the project in VS Code you simply need to open a terminal inside VS Code and run `make`. You need to be located in the top directory of the board you want to build i.e. if you want to build the code for the Pressure board project you need to be located inside the "Pressure" folder in the terminal. 
+
+### Flashing MCUs using the ST-link
+For flashing an MCU using the ST-link you need to connect the board to an ST-link. In the terminal you enter the command `make flash`. After the terminal stops outputting building information you can disconnect your board and connect it to a serial connection to see the output.
+
+### Debugging the code
+Connect the board to your computer via an ST-link. Ensure that the `DEBUG` tag in the Makefile is set to 1. Run `make` to compile a debug build of the program. Hit `F5` and put in breakpoints as needed. The debugging tool works as the standard VS Code debugging setup.
