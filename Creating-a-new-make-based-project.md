@@ -3,6 +3,7 @@ You will need the following to setup a project as a make-based project.
 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) to setup the MCU pinout.
 * [VS Code](https://code.visualstudio.com/download) for running the project.
+* You should already have followed the [guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace) to setup VS Code correctly. 
 
 ## Create a new basic project
 1. Create a new folder in the location of your local repository (CA_Embedded/STM32/YourProjectName)
