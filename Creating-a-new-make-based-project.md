@@ -23,8 +23,9 @@ In the next steps you will setup your project to use the CA Library functions an
 
 ### Setting up VS Code environment for debugging
 1. On the top-level inside of your project create a folder called '.vscode'
-2. Copy the `launch.json` and `c_cpp_properties.json` from another project. In the `launch.json` file update the `executable` field to "./build/YourProjectName.elf". You also need to ensure the `device` field matches your MCU as well as changing the `svdFile` to match the SVD file for your MCU. E.g. for a project using the STM32F401CCU6 MCU your `launch.json` file should look like:
+2. Copy the `launch.json` and `c_cpp_properties.json` shown below. In the `launch.json` file update the `executable` field to "./build/YourProjectName.elf". You also need to ensure the `device` field matches your MCU as well as changing the `svdFile` to match the SVD file for your MCU. E.g. for a project using the STM32F401CCU6 MCU your `launch.json` file should look like:
 
+`launch.json`:
 ```json
 {
     "version": "2.0.0",
@@ -48,6 +49,7 @@ In the next steps you will setup your project to use the CA Library functions an
 
 3. Below is an example of a bare-bones `c_cpp_properties.json` 
 
+`c_cpp_properties.json`:
 ```json
 {
     "configurations": [
