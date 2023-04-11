@@ -21,6 +21,71 @@ In the next steps you will setup your project to use the CA Library functions an
 
 ## Setting up VS Code and library functionalities
 
+### Setting up project dependencies
+In the top-level of your project download/create the following files:
+
+1. Copy the `makefile.init` from another project.
+2. Create a file called **pcbversion**. Write the PCB version in it e.g. `v1.0`.
+3. Download the relevant SVD file matching your MCU. SVD files can be found on the [STMicroelectronics](https://www.st.com/en/microcontrollers-microprocessors/stm32f401cc.html#cad-resources) page for your MCU under CAD Resources.
+4. Create a file called `.extSettings`. This file will contain all of the resources that should be included in your project. Below is an example of an `.extSettings` file including some of the standard libraries. Your project may need the ADC, a connection to SPI or I2C peripheral in which case you will have to add those libraries to your `.extSettings` file.
+
+``` make
+[ProjectFiles]
+HeaderPath=../Libraries/circularBuffer/Inc;../Libraries/FLASH_readwrite/Inc;../Libraries/Util/Inc;../Libraries/USBprint/Inc;../Libraries/jumpToBootloader/Inc;
+
+[Groups]
+../Libraries/circularBuffer/Src=../Libraries/circularBuffer/Src/circular_buffer.c;
+../Libraries/FLASH_readwrite/Src=../Libraries/FLASH_readwrite/Src/FLASH_readwrite.c;../Libraries/FLASH_readwrite/Src/HAL_otp.c;
+../Libraries/jumpToBootloader/Src=../Libraries/jumpToBootloader/Src/jumpToBootloader.c;
+../Libraries/USBprint/Src=../Libraries/USBprint/Src/usb_cdc_fops.c;../Libraries/USBprint/Src/USBprint.c;
+../Libraries/Util/Src=../Libraries/Util/Src/CAProtocol.c;../Libraries/Util/Src/CAProtocolStm.c;../Libraries/Util/Src/StmGpio.c;../Libraries/Util/Src/systeminfo.c;../Libraries/Util/Src/time32.c;
+```
+
+5. Open the STM32CubeMX and hit "Generate Code" again. This will add the dependencies specified in your `.extSettings` file to your Makefile.
+6. Open your Makefile. You will now need to add some configurations manually. At the very top above the target specification include the `makefile.init` as part of the building process. E.g. for the Temperature board it looks like:
+
+``` make
+######################################
+# makefile.init creates githash.h
+######################################
+include makefile.init
+makefile.init:
+	# No output .bin/.elf is created 
+
+######################################
+# target
+######################################
+TARGET = Temperature
+```
+
+7. Change the OPT flag to `OPT = -O2`.
+8. Add the ability to scan and print floats in the `LDFLAGS` declaration at the end:
+
+``` make
+LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections -u_printf_float -u_scanf_float
+```
+
+9. Finally, add the option of debugging your program locally by adding openocd flags after the clean up tag as:
+
+``` make
+
+#######################################
+# clean up
+#######################################
+clean:
+	-rm -fR $(BUILD_DIR)
+
+#######################################
+# openocd
+#######################################
+flash: all
+	openocd -f interface/stlink-v2.cfg -f target/stm32f4x.cfg -c "program $(BUILD_DIR)/$(TARGET).elf verify reset exit"
+     
+
+```  
+
+10. Run `make` in the terminal to see that the project compiles. Ensure that the working-directory of your terminal is at the top-level of your project.  
+
 ### Setting up VS Code environment for debugging
 1. On the top-level inside of your project create a folder called '.vscode'
 2. Copy the `launch.json` and `c_cpp_properties.json` shown below. In the `launch.json` file update the `executable` field to "./build/YourProjectName.elf". You also need to ensure the `device` field matches your MCU as well as changing the `svdFile` to match the SVD file for your MCU. E.g. for a project using the STM32F401CCU6 MCU your `launch.json` file should look like:
