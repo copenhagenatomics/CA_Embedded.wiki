@@ -46,7 +46,7 @@ In the next steps you will setup your project to use the CA Library functions an
 }
 ```
 
-3. 
+3. Below is an example of a bare-bones `c_cpp_properties.json` 
 
 ```json
 {
