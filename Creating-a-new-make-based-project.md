@@ -7,12 +7,12 @@ You will need the following to setup a project as a make-based project.
 
 ## Create a new basic project
 1. Create a new folder in the location of your local repository (CA_Embedded/STM32/YourProjectName)
-2. Open the STM32CubeMX tool. Create a new project in the File->New Project... menu.
+2. Open the STM32CubeMX tool. Create a new project in the "File->New Project..." menu.
 3. Choose the relevant MCU in the MCU Selector and hit "Start Project".
 4. Configure the pinout and clock to match your physical board.
 5. Go into the "Project Manager" tab. In "Project Name" write in the name corresponding to your folder name chosen in step 1. 
-6. Choose 'Makefile' in the Toolchain / IDE drop down menu. 
-7. Hit 'Generate Code'. 
+6. Choose 'Makefile' in the "Toolchain / IDE" drop down menu. 
+7. Hit "Generate Code". 
 8. Open VS Code in the 'YourProjectName'-folder. 
 9. Open a new terminal and type 'make'. The basic project should be building now. 
 
@@ -23,7 +23,7 @@ In the next steps you will setup your project to use the CA Library functions an
 
 ### Setting up VS Code environment for debugging
 1. On the top-level inside of your project create a folder called '.vscode'
-2. Copy the 'launch.json' and 'c_cpp_properties.json' from another project. In the 'launch.json' file update the "executable" field to ./build/YourProjectName.elf. You also need to ensure the "device" field matches your MCU as well as changing the "svdFile" to match the svdFile for your MCU. E.g. for a project using the STM32F401CCU6 MCU your 'launch.json' file should look like:
+2. Copy the `launch.json` and `c_cpp_properties.json` from another project. In the `launch.json` file update the `executable` field to "./build/YourProjectName.elf". You also need to ensure the `device` field matches your MCU as well as changing the `svdFile` to match the SVD file for your MCU. E.g. for a project using the STM32F401CCU6 MCU your `launch.json` file should look like:
 
 ```json
 {
