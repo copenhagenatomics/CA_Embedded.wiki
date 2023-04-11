@@ -3,7 +3,7 @@ You will need the following to setup a project as a make-based project.
 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) to setup the MCU pinout.
 * [VS Code](https://code.visualstudio.com/download) for running the project.
-* You should already have followed the [guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace) to setup VS Code correctly. 
+* You should already have completed the [guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace) to setup VS Code correctly. 
 
 ## Create a new basic project
 1. Create a new folder in the location of your local repository (CA_Embedded/STM32/YourProjectName)
@@ -21,4 +21,89 @@ In the next steps you will setup your project to use the CA Library functions an
 
 ## Setting up VS Code and library functionalities
 
+### Setting up VS Code environment for debugging
+1. On the top-level inside of your project create a folder called '.vscode'
+2. Copy the 'launch.json' and 'c_cpp_properties.json' from another project. In the 'launch.json' file update the "executable" field to ./build/YourProjectName.elf. You also need to ensure the "device" field matches your MCU as well as changing the "svdFile" to match the svdFile for your MCU. E.g. for a project using the STM32F401CCU6 MCU your 'launch.json' file should look like:
 
+```json
+{
+    "version": "2.0.0",
+    "configurations": [{
+        "name": "Cortex Debug",
+        "cwd": "${workspaceRoot}",
+        "executable": "./build/YourProjectName.elf",
+        "request": "launch",
+        "type": "cortex-debug",
+        "servertype": "openocd",
+        "device": "STM32F401CCU6",
+        "configFiles": [
+            "interface/stlink-v2.cfg",
+            "target/stm32f4x.cfg"
+        ],
+        "svdFile": "STM32F401.svd",
+        "showDevDebugOutput": "raw"
+    }]
+}
+```
+
+3. 
+
+```json
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/../Libraries/circularBuffer/**",
+                "${workspaceFolder}/../Libraries/FLASH_readwrite/**",
+                "${workspaceFolder}/../Libraries/jumpToBootloader/**",
+                "${workspaceFolder}/../Libraries/USBprint/**",
+                "${workspaceFolder}/../Libraries/Util/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "USE_HAL_DRIVER",
+                "STM32F401xC"
+            ],
+            "compilerPath": "/usr/bin/arm-none-eabi-gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm",
+            "compilerArgs": [
+                "-mcpu=cortex-m4",
+                "-mthumb"
+            ]
+        },
+        {
+            "name": "Windows",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/../Libraries/circularBuffer/**",
+                "${workspaceFolder}/../Libraries/FLASH_readwrite/**",
+                "${workspaceFolder}/../Libraries/jumpToBootloader/**",
+                "${workspaceFolder}/../Libraries/USBprint/**",
+                "${workspaceFolder}/../Libraries/Util/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "USE_HAL_DRIVER",
+                "STM32F401xC"
+            ],
+            "compilerPath": "${env:ARMGCC_DIR}/arm-none-eabi-gcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm",
+            "compilerArgs": [
+                "-mcpu=cortex-m4",
+                "-mthumb"
+            ]
+        }
+    ],
+    "version": 4
+}
+```
