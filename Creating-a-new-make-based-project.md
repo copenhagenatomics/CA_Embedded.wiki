@@ -26,6 +26,7 @@ In the next steps you will setup your project to use the CA Library functions an
 2. Copy the `launch.json` and `c_cpp_properties.json` shown below. In the `launch.json` file update the `executable` field to "./build/YourProjectName.elf". You also need to ensure the `device` field matches your MCU as well as changing the `svdFile` to match the SVD file for your MCU. E.g. for a project using the STM32F401CCU6 MCU your `launch.json` file should look like:
 
 `launch.json`:
+
 ```json
 {
     "version": "2.0.0",
@@ -47,9 +48,10 @@ In the next steps you will setup your project to use the CA Library functions an
 }
 ```
 
-3. Below is an example of a bare-bones `c_cpp_properties.json` 
+3. Below is an example of a bare-bones `c_cpp_properties.json`. It includes the standard libraries that allow you to communicate with a board over USB. Your project may need the ADC, a connection to SPI or I2C peripheral in which case you will have to add those libraries to your `c_cpp_properties.json` file. Ensure that you are using the correct MCU in the `defines` and `compilerArgs` sections. Update both for the Linux and Windows sections.
 
 `c_cpp_properties.json`:
+
 ```json
 {
     "configurations": [
