@@ -15,9 +15,14 @@ Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your termin
 ## Setting up the VS Code workspace
 In VS Code the following extensions are needed to be able to run and debug projects.
 
-* C/C++
+* C/C++ Extension Pack
 * Cortex-Debug
 * LinkerScript (Not necessary, but nice to have when working with the FLASH layout)
+
+In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
+
+![image](https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png)
+
 
 ### In Windows
 You need to create an environment variable named `ARMGCC_DIR` in the user variables. This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
