@@ -2,10 +2,24 @@
 
 ## Pre-requisites
 * VS Code
-* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/downloads/-/gnu-rm) for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
-* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/) for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
-* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
+* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/downloads/-/gnu-rm), for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
+* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/), for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
+* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
+### OpenOCD installation on Windows
+On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files\`. 
+
+### Compiler installation on Windows
+The GNU ARM embedded toolchain installation file will be located in your downloads folder. Click the install file. You should use the settings shown below
+
+<p align="center">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231735542-e75371ee-7993-4f9e-a61c-ac2cd48eb69b.png">
+</p>
+
+### Make installation on Windows
+The make installation file will be located in your downloads folder. Simply run the installation file with default settings.
+
+### Installation validation
 Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
 
 * `arm-none-eabi-gcc --version`
