@@ -7,7 +7,7 @@
 * `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
 ### OpenOCD installation on Windows
-On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files\`. 
+On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files (x86)\`. 
 
 ### Compiler installation on Windows
 The GNU ARM embedded toolchain installation file will be located in your downloads folder. Click the install file. You should use the settings shown below
@@ -38,17 +38,30 @@ In VS Code you can add the extensions by clicking the Extensions tab (red arrow)
 ![image](https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png)
 
 
-### In Windows
-You need to create an environment variable named `ARMGCC_DIR` in the user variables. This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
+## Setting up environment variables (Windows only)
+Open your environment variables by pressing the Windows-key and typing 'system'. Press "Advanced system settings" (red arrow).
 
 <p align="center">
-  <img width="550" src="https://user-images.githubusercontent.com/118968234/229443135-d062ae34-370a-486c-9522-e6f3e9ce6e6f.png">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231737802-9cccc0eb-4f58-4b94-b66f-f324ac646053.png">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231739202-3c9429df-823e-4d76-a8b5-e6e504fa528d.png">
 </p>
 
-Then you need to add 3 elements into the user path variable: the `%ARMGCC_DIR%`defined before as well as the path to the bin directories of OpenOCD and Gnu.
+Press the environment variables buttons (red arrow) as shown below.
 
 <p align="center">
-  <img width="550" src="https://user-images.githubusercontent.com/118968234/229443115-07a42107-29d5-47ad-9243-1d2696e6dd09.png">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231737722-82ae496d-f6f4-4c03-bd45-71415a14340b.png">
+</p>
+
+You need to create an environment variable named `ARMGCC_DIR` in the user variables. Press "new...". This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
+
+<p align="center">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231738304-05d88ba3-cd9b-4d1d-aadf-819620c1f0eb.png">
+</p>
+
+Then you need to add 3 elements into the user 'Path' variable. A reference to the`%ARMGCC_DIR%`defined before as well as the path to the bin directories of OpenOCD and Gnu.
+
+<p align="center">
+  <img width="1000" src="https://user-images.githubusercontent.com/72007269/231738710-5f4b0387-3796-4c65-b9c2-603c6eb38452.png">
 </p>
 
 ## Running and building projects
