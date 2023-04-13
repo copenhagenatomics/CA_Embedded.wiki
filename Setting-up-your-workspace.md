@@ -17,6 +17,7 @@ In VS Code the following extensions are needed to be able to run and debug proje
 
 * C/C++
 * Cortex-Debug
+* LinkerScript (Not necessary, but nice to have when working with the FLASH layout)
 
 ### In Windows
 You need to create an environment variable named `ARMGCC_DIR` in the user variables. This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
