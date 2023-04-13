@@ -42,8 +42,8 @@ In VS Code you can add the extensions by clicking the Extensions tab (red arrow)
 Open your environment variables by pressing the Windows-key and typing 'system'. Press "Advanced system settings" (red arrow).
 
 <p align="center">
-  <img width="550" src="https://user-images.githubusercontent.com/72007269/231737802-9cccc0eb-4f58-4b94-b66f-f324ac646053.png">
-  <img width="550" src="https://user-images.githubusercontent.com/72007269/231739202-3c9429df-823e-4d76-a8b5-e6e504fa528d.png">
+  <img width="450" src="https://user-images.githubusercontent.com/72007269/231737802-9cccc0eb-4f58-4b94-b66f-f324ac646053.png">
+  <img width="450" src="https://user-images.githubusercontent.com/72007269/231739202-3c9429df-823e-4d76-a8b5-e6e504fa528d.png">
 </p>
 
 Press the environment variables buttons (red arrow) as shown below.
