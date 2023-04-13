@@ -56,16 +56,16 @@ Press the environment variables buttons (red arrow) as shown below.
   <img width="350" src="https://user-images.githubusercontent.com/72007269/231737722-82ae496d-f6f4-4c03-bd45-71415a14340b.png">
 </p>
 
-You need to create an environment variable named `ARMGCC_DIR` in the user variables. Press "new...". This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
+You need to create an environment variable named `ARMGCC_DIR` and `OPENOCD_SCRIPTS` in the user variables. Press "new...". The `ARMGCC_DIR` variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`). The `OPENOCD_SCRIPTS` should point to the scripts folder (typically `C:\Program Files (x86)\OpenOCD-20230202-0.12.0\share\openocd\scripts`)
 
 <p align="center">
-  <img width="550" src="https://user-images.githubusercontent.com/72007269/231738304-05d88ba3-cd9b-4d1d-aadf-819620c1f0eb.png">
+  <img width="550" src="https://user-images.githubusercontent.com/72007269/231742621-e08033c6-ed57-4e1d-aa51-c4551f9a572c.png">
 </p>
 
-Then you need to add 3 elements into the user 'Path' variable. A reference to the`%ARMGCC_DIR%`defined before as well as the path to the bin directories of OpenOCD and Gnu.
+Then you need to add 4 elements into the user 'Path' variable. A reference to the`%ARMGCC_DIR%` and `%OPENOCD_SCRIPTS%` defined before as well as the path to the bin directories of OpenOCD and Gnu.
 
 <p align="center">
-  <img width="1000" src="https://user-images.githubusercontent.com/72007269/231738710-5f4b0387-3796-4c65-b9c2-603c6eb38452.png">
+  <img width="1000" src="https://user-images.githubusercontent.com/72007269/231743362-a47f3a8c-a6b3-49ed-b776-6c23d96e014a.png">
 </p>
 
 ## Running and building projects
