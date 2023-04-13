@@ -6,6 +6,8 @@
 * `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/), for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
 * `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
+On Linux system simply run the installation command for the three packages through your package manager after which you can move to 'Installation validation'. For Windows follow the next steps.
+
 ### OpenOCD installation on Windows
 On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files (x86)\`. 
 
