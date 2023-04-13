@@ -19,7 +19,7 @@ The GNU ARM embedded toolchain installation file will be located in your downloa
 </p>
 
 ### Make installation on Windows
-The make installation file will be located in your downloads folder. Simply run the installation file with default settings.
+Locate the make installation file typically in your downloads folder. Simply run the installation file with default settings.
 
 ### Installation validation
 Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
