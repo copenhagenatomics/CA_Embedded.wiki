@@ -35,7 +35,9 @@ In VS Code the following extensions are needed to be able to run and debug proje
 
 In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
 
-![image](https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png)
+<p align="center">
+  <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
+</p>
 
 
 ## Setting up environment variables (Windows only)
@@ -49,7 +51,7 @@ Open your environment variables by pressing the Windows-key and typing 'system'.
 Press the environment variables buttons (red arrow) as shown below.
 
 <p align="center">
-  <img width="550" src="https://user-images.githubusercontent.com/72007269/231737722-82ae496d-f6f4-4c03-bd45-71415a14340b.png">
+  <img width="350" src="https://user-images.githubusercontent.com/72007269/231737722-82ae496d-f6f4-4c03-bd45-71415a14340b.png">
 </p>
 
 You need to create an environment variable named `ARMGCC_DIR` in the user variables. Press "new...". This variable should be filled with the path the ARMGCC bin directory (typically `C:\Program Files (x86)\GNU Arm Embedded Toolchain\10 2021.10\bin`).
