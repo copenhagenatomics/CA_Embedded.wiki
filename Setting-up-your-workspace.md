@@ -2,7 +2,7 @@
 
 ## Pre-requisites
 * VS Code
-* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/downloads/-/gnu-rm), for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
+* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain), for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
 * `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/), for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
 * `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources'), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
