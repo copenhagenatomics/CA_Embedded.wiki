@@ -1,0 +1,34 @@
+# Setting up your workspace for make based STM32 projects (Linux)
+
+## Pre-requisites
+* VS Code
+* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
+* Compiler: `arm-none-eabi-gcc`. Download link for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
+* `openocd` for debugging in VS Code. Download link for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
+* `make` for compiling the projects. Download link for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
+
+### Installation validation
+Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
+
+* `arm-none-eabi-gcc --version`
+* `openocd --version`
+* `make --version`
+
+## Setting up the VS Code workspace
+In VS Code the following extensions are needed to be able to run and debug projects.  
+
+* C/C++ Extension Pack. 
+* Cortex-Debug. 
+* LinkerScript (Not necessary, but nice to have when working with the FLASH layout). 
+
+In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
+
+<p align="center">
+  <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
+</p>
+
+**NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below**
+
+* Link to [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) .vsix file.
+* Link to [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) .vsix file.
+* Link to [LinkerScript](https://marketplace.visualstudio.com/items?itemName=ZixuanWang.linkerscript) .vsix file.
