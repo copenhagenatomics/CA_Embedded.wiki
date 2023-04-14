@@ -3,9 +3,9 @@
 ## Pre-requisites
 * VS Code
 * [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
-* Compiler: `Arm GNU Toolchain`. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain).
-* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/).
-* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources').
+* `Arm GNU Toolchain`: Compiler. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain).
+* `openocd`: On-Chip debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/).
+* `make`: Compiling framework. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources').
 
 ### OpenOCD installation
 On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files (x86)\`. 
