@@ -65,3 +65,5 @@ In VS Code you can add the extensions by clicking the Extensions tab (red arrow)
 <p align="center">
   <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
 </p>
+
+You should now be setup for building, flashing and debugging from VS Code. Follow [this guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Building,-uploading-and-debugging-in-VS-Code) for an in-depth guide of working in VS Code.
