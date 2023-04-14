@@ -2,13 +2,14 @@
 
 ## Pre-requisites
 * VS Code
+* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
 * Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain), for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
 * `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/), for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
 * `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources'), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
 On Linux system simply run the installation command for the three packages through your package manager after which you can move to 'Installation validation'. For Windows follow the next steps.
 
-### OpenOCD installation on Windows
+### OpenOCD installation
 On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files (x86)\`. 
 
 ### Compiler installation on Windows
@@ -18,29 +19,8 @@ The GNU ARM embedded toolchain installation file will be located in your downloa
   <img width="550" src="https://user-images.githubusercontent.com/72007269/231735542-e75371ee-7993-4f9e-a61c-ac2cd48eb69b.png">
 </p>
 
-### Make installation on Windows
+### Make installation
 Locate the make installation file typically in your downloads folder. Simply run the installation file with default settings.
-
-### Installation validation
-Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
-
-* `arm-none-eabi-gcc --version`
-* `openocd --version`
-* `make --version`
-
-## Setting up the VS Code workspace
-In VS Code the following extensions are needed to be able to run and debug projects.
-
-* C/C++ Extension Pack
-* Cortex-Debug
-* LinkerScript (Not necessary, but nice to have when working with the FLASH layout)
-
-In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
-
-<p align="center">
-  <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
-</p>
-
 
 ## Setting up environment variables (Windows only)
 Open your environment variables by pressing the Windows-key and typing 'system'. Press "Advanced system settings" (red arrow).
@@ -67,6 +47,28 @@ Then you need to add 4 elements into the user 'Path' variable. A reference to th
 <p align="center">
   <img width="1000" src="https://user-images.githubusercontent.com/72007269/231743362-a47f3a8c-a6b3-49ed-b776-6c23d96e014a.png">
 </p>
+
+### Installation validation
+Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
+
+* `arm-none-eabi-gcc --version`
+* `openocd --version`
+* `make --version`
+
+## Setting up the VS Code workspace
+In VS Code the following extensions are needed to be able to run and debug projects.
+
+* C/C++ Extension Pack
+* Cortex-Debug
+* LinkerScript (Not necessary, but nice to have when working with the FLASH layout)
+
+In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
+
+<p align="center">
+  <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
+</p>
+
+
 
 ## Running and building projects
 
