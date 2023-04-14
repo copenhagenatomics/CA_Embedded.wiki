@@ -2,7 +2,7 @@
 
 ## Pre-requisites
 * VS Code
-* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
+* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Currently not available for Windows 11)
 * `Arm GNU Toolchain`: Compiler. Download [link](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain).
 * `openocd`: On-Chip debugging in VS Code. Download [link](https://gnutoolchains.com/arm-eabi/openocd/).
 * `make`: Compiling framework. Download [link](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources').
