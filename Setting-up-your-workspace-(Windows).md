@@ -20,7 +20,7 @@ The GNU ARM embedded toolchain installation file will be located in your downloa
 ### Make installation
 Locate the make installation file typically in your downloads folder. Simply run the installation file with default settings.
 
-## Setting up environment variables (Windows only)
+## Setting up environment variables
 Open your environment variables by pressing the Windows-key and typing 'system'. Press "Advanced system settings" (red arrow).
 
 <p align="center">
