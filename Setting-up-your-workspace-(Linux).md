@@ -24,11 +24,26 @@ In VS Code the following extensions are needed to be able to run and debug proje
 In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
 
 <p align="center">
-  <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
+  <img width="650" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
 </p>
 
-**NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below**
+**NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below.**
 
 * Link to [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) .vsix file.
 * Link to [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) .vsix file.
 * Link to [LinkerScript](https://marketplace.visualstudio.com/items?itemName=ZixuanWang.linkerscript) .vsix file.
+
+Click 'Download Extension' as indicated by the green arrow.
+
+<p align="center">
+  <img width="650" src="https://user-images.githubusercontent.com/72007269/232017508-900640d6-b137-4fb8-acc0-fb0d8ce4d815.png">
+</p>
+
+
+In VS Code click the Extension tab (red arrow). Click the three dots in the top right (green arrow). Click "Install from VSIX..." (blue arrow). Choose the extensions from your download location.
+
+<p align="center">
+  <img width="650" src="https://user-images.githubusercontent.com/72007269/232018205-efdcf2e4-572d-4247-b8d8-c069e0d98d0c.png">
+</p>
+
+You should now be setup for building, flashing and debugging from VS Code. Follow this guide for an in-depth guide of working in VS Code.
