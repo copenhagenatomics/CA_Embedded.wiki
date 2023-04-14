@@ -27,7 +27,7 @@ In VS Code you can add the extensions by clicking the Extensions tab (red arrow)
   <img width="650" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
 </p>
 
-**NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below.**
+**NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below. If not, then go the bottom of the page.**
 
 * Link to [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) .vsix file.
 * Link to [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) .vsix file.
