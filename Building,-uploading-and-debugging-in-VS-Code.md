@@ -1,3 +1,6 @@
+## Pre-requisites
+Prior to working with the source-code your workspace must be set up correctly. If you haven't setup your workspace follow either the [Windows guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace-(Windows)) or the [Linux guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace-(Linux)) first.
+
 ## Running and building projects
 
 ### Building projects
