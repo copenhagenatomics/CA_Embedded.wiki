@@ -46,4 +46,4 @@ In VS Code click the Extension tab (red arrow). Click the three dots in the top 
   <img width="650" src="https://user-images.githubusercontent.com/72007269/232018205-efdcf2e4-572d-4247-b8d8-c069e0d98d0c.png">
 </p>
 
-You should now be setup for building, flashing and debugging from VS Code. Follow this guide for an in-depth guide of working in VS Code.
+You should now be setup for building, flashing and debugging from VS Code. Follow [this guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Building,-uploading-and-debugging-in-VS-Code) for an in-depth guide of working in VS Code.
