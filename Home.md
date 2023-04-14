@@ -4,6 +4,7 @@ This wiki contains pages helping you work set up your work space locally to work
 
 * Depending on your OS follow the guide for [Windows based systems](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace-(Windows)) or [Linux based systems](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace-(Linux)) to setup your workspace.
 * Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Creating-a-new-make-based-project) for a guide on how to create a new make-based project.
+* Click [here](https://github.com/copenhagenatomics/CA_Embedded/wiki/Building,-uploading-and-debugging-in-VS-Code) for a guide on how to build, upload software to boards and debugging in VS Code.
 
 ## Uploading software to boards
 
