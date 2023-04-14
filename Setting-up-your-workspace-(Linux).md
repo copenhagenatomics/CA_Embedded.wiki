@@ -3,15 +3,15 @@
 ## Pre-requisites
 * VS Code
 * [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html)
-* Compiler: `arm-none-eabi-gcc`.
+* `arm-none-eabi-gcc`: ARM compiler.
     * Arch Linux: `sudo pacman -S arm-none-eabi-gcc`
     * Ubuntu: `sudo apt-get install arm-none-eabi-gcc`
     * Debian: `sudo apt install arm-none-eabi-gcc`  
-* `openocd` for debugging in VS Code.
+* `openocd`: for debugging in VS Code.
     * Arch Linux: `sudo pacman -S openocd`
     * Ubuntu: `sudo apt-get install openocd`
     * Debian: `sudo apt install openocd`  
-* `make` for compiling the projects.
+* `make`: for compiling the projects.
     * Arch Linux: `sudo pacman -S make`
     * Ubuntu: `sudo apt-get install make`
     * Debian: `sudo apt install make`  
