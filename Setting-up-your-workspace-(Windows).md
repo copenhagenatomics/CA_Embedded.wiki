@@ -1,4 +1,4 @@
-# Setting up your workspace for make based STM32 projects
+# Setting up your workspace for make based STM32 projects (Windows)
 
 ## Pre-requisites
 * VS Code
