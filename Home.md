@@ -1,4 +1,4 @@
-This wiki contains pages helping you work set up your work space locally to work with the source-code as well as working with the MCU boards.
+This wiki contains pages helping you work set up your workspace locally to work with the source-code as well as working with the MCU boards.
 
 ## Working with source code
 
