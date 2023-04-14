@@ -2,7 +2,7 @@
 
 ## Pre-requisites
 * VS Code
-* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
+* [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html)
 * Compiler: `arm-none-eabi-gcc`.
     * Arch Linux: `sudo pacman -S arm-none-eabi-gcc`
     * Ubuntu: `sudo apt-get install arm-none-eabi-gcc`
