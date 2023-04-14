@@ -7,8 +7,14 @@
     * Arch Linux: `sudo pacman -S arm-none-eabi-gcc`
     * Ubuntu: `sudo apt-get install arm-none-eabi-gcc`
     * Debian: `sudo apt install arm-none-eabi-gcc`  
-* `openocd` for debugging in VS Code. Download link for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
-* `make` for compiling the projects. Download link for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
+* `openocd` for debugging in VS Code.
+    * Arch Linux: `sudo pacman -S openocd`
+    * Ubuntu: `sudo apt-get install openocd`
+    * Debian: `sudo apt install openocd`  
+* `make` for compiling the projects.
+    * Arch Linux: `sudo pacman -S make`
+    * Ubuntu: `sudo apt-get install make`
+    * Debian: `sudo apt install make`  
 
 ### Installation validation
 Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your terminal by running
