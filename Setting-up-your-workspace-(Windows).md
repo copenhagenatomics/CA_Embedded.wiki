@@ -3,11 +3,9 @@
 ## Pre-requisites
 * VS Code
 * [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
-* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain), for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
-* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/), for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
-* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources'), for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
-
-On Linux system simply run the installation command for the three packages through your package manager after which you can move to 'Installation validation'. For Windows follow the next steps.
+* Compiler: `arm-none-eabi-gcc`. Download link for [Windows](https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain).
+* `openocd` for debugging in VS Code. Download link for [Windows](https://gnutoolchains.com/arm-eabi/openocd/).
+* `make` for compiling the projects. Download link for [Windows](https://gnuwin32.sourceforge.net/packages/make.htm) (choose 'Complete package, except sources').
 
 ### OpenOCD installation
 On Windows `openocd` will go into your download folder as a zip-file. Unzip the package. Enter the unzipped folder where you will find another folder called `OpenOCD-xx-yy` where xx and yy denotes the version you downloaded. Move that directory to `C:\Program Files (x86)\`. 
@@ -67,16 +65,3 @@ In VS Code you can add the extensions by clicking the Extensions tab (red arrow)
 <p align="center">
   <img width="850" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
 </p>
-
-
-
-## Running and building projects
-
-### Building projects
-For building the project in VS Code you simply need to open a terminal inside VS Code and run `make`. You need to be located in the top directory of the board you want to build i.e. if you want to build the code for the Pressure board project you need to be located inside the "Pressure" folder in the terminal. 
-
-### Flashing MCUs using the ST-link
-For flashing an MCU using the ST-link you need to connect the board to an ST-link. In the terminal in VS code you enter the command `make flash`. After the terminal stops outputting building information you can disconnect your board and connect it to a serial connection to see the output.
-
-### Debugging the code
-Connect the board to your computer via an ST-link. Ensure that the `DEBUG` tag in the Makefile is set to 1. Run `make` to compile a debug build of the program. Hit `F5` and put in breakpoints as needed. The debugging tool works as the standard VS Code debugging setup.
