@@ -4,6 +4,7 @@
 * VS Code
 * [ST-link driver](https://www.st.com/en/development-tools/stsw-link009.html) (Not available for Windows 11)
 * Compiler: `arm-none-eabi-gcc`. Download link for [Arch Linux](https://archlinux.org/packages/community/x86_64/arm-none-eabi-gcc/).
+    * Arch Linux: `sudo pacman -S ` 
 * `openocd` for debugging in VS Code. Download link for [Arch Linux](https://archlinux.org/packages/community/x86_64/openocd/).
 * `make` for compiling the projects. Download link for [Arch Linux](https://archlinux.org/packages/core/x86_64/make/).
 
