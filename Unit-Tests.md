@@ -34,6 +34,6 @@ At the time of writing this page, there is no procedure for writing unit tests, 
 
 1. Try to create fakes at the HAL level. This maximises coverage for code written at CA.
 2. Include the ".c" file of the UUT, and include it last. This has two benefits:
-  1. The internals of the module are available to perform grey/white box testing, where appropriate
-  2. It is possible to add "fake" headers in front of the UUT include, which prevents "real" headers from being included. This allows unit testing code to be included in the source module replacing real code (where appropriate) without modifying the source code at all. An example is the fake HAL header file. By using the same header guards as the real HAL, the fake HAL prevents it from being included, and therefore allows fake HAL functions that can be manipulated for testing.
+   1. The internals of the module are available to perform grey/white box testing, where appropriate
+   2. It is possible to add "fake" headers in front of the UUT include, which prevents "real" headers from being included. This allows unit testing code to be included in the source module replacing real code (where appropriate) without modifying the source code at all. An example is the fake HAL header file. By using the same header guards as the real HAL, the fake HAL prevents it from being included, and therefore allows fake HAL functions that can be manipulated for testing.
 
