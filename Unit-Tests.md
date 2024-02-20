@@ -28,7 +28,7 @@ A variety of options exist:
       -v, --verbose         Maximum output (e.g. outputs reason for failure, in case of failure)
 
 
-![image](https://github.com/copenhagenatomics/CA_Embedded/assets/141138893/80473321-295d-46c7-b5dd-72cdfe12f298)
+![Successful Test Run](https://github.com/copenhagenatomics/CA_Embedded/assets/141138893/80473321-295d-46c7-b5dd-72cdfe12f298)
 A successful test run
 
 # Writing Tests
