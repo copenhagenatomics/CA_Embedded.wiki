@@ -13,7 +13,7 @@ The GoogleTest libraries are automatically downloaded by cmake
 
 # Running Tests
 
-The tests can be run by entering the <unit_testing> sub-folder and running <./unitTests.py>.
+The tests can be run by entering the `unit_testing` sub-folder and running `./unitTests.py>`.
 
 A variety of options exist:
 
