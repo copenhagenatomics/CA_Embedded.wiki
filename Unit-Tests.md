@@ -16,17 +16,17 @@ The GoogleTest libraries are automatically downloaded by cmake
 The tests can be run by entering the <unit_testing> sub-folder and running <./unitTests.py>.
 
 A variety of options exist:
-<
-usage: unitTests.py [-h] [-R REGEX] [-v]
 
-Run unit tests
+    usage: unitTests.py [-h] [-R REGEX] [-v]
+    
+    Run unit tests
+    
+    options:
+      -h, --help            show this help message and exit
+      -R REGEX, --regex REGEX
+                            Only run the unit tests matching this regex
+      -v, --verbose         Maximum output (e.g. outputs reason for failure, in case of failure)
 
-options:
-  -h, --help            show this help message and exit
-  -R REGEX, --regex REGEX
-                        Only run the unit tests matching this regex
-  -v, --verbose         Maximum output (e.g. outputs reason for failure, in case of failure)
->
 
 # Writing Tests
 
