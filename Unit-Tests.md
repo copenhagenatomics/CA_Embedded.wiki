@@ -34,6 +34,8 @@ A variety of options exist:
   <figcaption>Successful Test Run</figcaption>
 </figure>
 
+If no arguments are given then all of the unit test files are compiled and run. 
+
 # Writing Tests
 
 At the time of writing this page, there is no procedure for writing unit tests, but there are some general suggestions:
