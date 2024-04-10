@@ -31,7 +31,6 @@ A variety of options exist:
 
 <figure>
   <img src="https://github.com/copenhagenatomics/CA_Embedded/assets/141138893/80473321-295d-46c7-b5dd-72cdfe12f298">
-  <figcaption>Successful Test Run</figcaption>
 </figure>
 
 If no arguments are given then all of the unit test files are compiled and run. 
