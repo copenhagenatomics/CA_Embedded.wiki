@@ -17,7 +17,7 @@ The tests can be run by entering the `unit_testing` sub-folder and running `./un
 
 A variety of options exist:
 
-    usage: unitTests.py [-h] [-R REGEX] [-v]
+    usage: unitTests.py [-h] [-D DIR] [-R REGEX] [-v]
     
     Run unit tests
     
