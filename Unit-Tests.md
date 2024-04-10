@@ -23,6 +23,7 @@ A variety of options exist:
     
     options:
       -h, --help            show this help message and exit
+      -D DIR, --dir DIR     Run the CMakeLists.txt in the specified directory
       -R REGEX, --regex REGEX
                             Only run the unit tests matching this regex
       -v, --verbose         Maximum output (e.g. outputs reason for failure, in case of failure)
