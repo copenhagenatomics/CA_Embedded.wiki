@@ -4,7 +4,56 @@ The unit tests for CA_Embedded are performed using GoogleTest suite. The tests a
 
 The user guide for google test can be found [here](https://google.github.io/googletest/).
 
-# Pre-requisites
+# Setup unit-test environment for Windows
+Tested on Windows 11 (should work on Windows 10 but WSL might not be installed by default)
+
+## Installing Windows Subsystem for Linux (WSL)
+* Open a terminal
+```
+wsl --install -d Debian
+```
+* Choose username and password for Linux system (can be different from Windows)
+
+**Note:**
+You might get an error telling you that Virtualization is not enabled, in that case, you need to activate it in the BIOS of the computer.
+You can also be asked to restart your computer.
+
+## Installing required packages in WSL
+* Once inside the Linux subsystem (you can reopen it from the Start Menu, look for Debian), type the following commands, to update and install the required packages:
+```
+sudo apt update && sudo apt upgrade
+```
+```
+sudo apt install python3
+```
+```
+sudo apt install cmake
+```
+```
+sudo apt install build-essential checkinstall zlib1g-dev libssl-dev -y
+```
+* You can check that the packages are installed with the following commands:
+
+```
+python3 --version
+```
+```
+cmake --version
+```
+```
+cc --version
+```
+```
+cpp --version
+```
+
+## Preparing CS code
+* Open VS code (in Windows)
+* Install the WSL extension
+* To run a unit test, open a new `Debian (WSL)` terminal in VS code
+
+
+# Linux pre-requisites
 
 * cmake 3.25 or greater
 * python 3 or greater
