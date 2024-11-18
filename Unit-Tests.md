@@ -32,6 +32,9 @@ sudo apt install cmake
 ```
 sudo apt install build-essential checkinstall zlib1g-dev libssl-dev -y
 ```
+```
+sudo apt-get install wget
+```
 * You can check that the packages are installed with the following commands:
 
 ```
@@ -47,11 +50,21 @@ cc --version
 cpp --version
 ```
 
-## Preparing CS code
-* Open VS code (in Windows)
-* Install the WSL extension
-* To run a unit test, open a new `Debian (WSL)` terminal in VS code
+## Preparing VS code
+* Go to the project folder (can be located on Windows):
+```
+cd /mnt/c/Users/...
+```
+* Install VS code server in Linux
+```
+code .
+```
+* Install C/C++ Extension pack and Cmake Tools in VS code
+* You should see that you're remotely connecting to WSL on the bottom left
 
+<figure>
+  <img src="https://github.com/user-attachments/assets/9b13305f-0b53-4a1f-b795-2d4848a25fe2">
+</figure>
 
 # Linux pre-requisites
 
