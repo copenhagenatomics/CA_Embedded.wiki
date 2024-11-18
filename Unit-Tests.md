@@ -33,7 +33,7 @@ sudo apt install cmake
 sudo apt install build-essential checkinstall zlib1g-dev libssl-dev -y
 ```
 ```
-sudo apt-get install wget
+sudo apt install wget
 ```
 * You can check that the packages are installed with the following commands:
 
