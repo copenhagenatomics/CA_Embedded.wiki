@@ -80,7 +80,7 @@ Host github.com
 - Define git username and email:
 ```
 git config --global user.name "GitHub_username"
-git config --global user.name "your_email@example.com"
+git config --global user.email "your_email@example.com"
 ```
 
 ## Preparing VS Code
