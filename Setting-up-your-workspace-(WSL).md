@@ -1,7 +1,3 @@
-## Pre-requisites
-
-- VS Code
-
 ## WSL installation
 
 Tested on Windows 11 (should work on Windows 10 but WSL might not be installed by default)
