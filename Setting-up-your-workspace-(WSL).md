@@ -33,6 +33,10 @@ sudo ln -s /usr/share/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi/bin/arm-n
 sudo ln -s /usr/share/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-size /usr/bin/arm-none-eabi-size
 sudo ln -s /usr/share/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-objcopy /usr/bin/arm-none-eabi-objcopy
 ```
+- Remove archive:
+```
+sudo rm /usr/share/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi.xz
+```
 
 - Verify the installation:
 ```
