@@ -10,7 +10,7 @@ Tested on Windows 11 (should work on Windows 10 but WSL might not be installed b
 ## Installing Windows Subsystem for Linux (WSL)
 * Open a terminal
 ```
-wsl --install -d Debian
+wsl --install -d Ubuntu
 ```
 * Choose username and password for Linux system (can be different from Windows)
 
