@@ -25,15 +25,18 @@ Ensure `arm-none-eabi-gcc`, `openocd` and `make` are recognized from your termin
 ## Setting up the VS Code workspace
 In VS Code the following extensions are needed to be able to run and debug projects.  
 
-* C/C++ Extension Pack. (note: works only with official Microsoft VS Code releases)
-* Cortex-Debug. 
-* LinkerScript (Not necessary, but nice to have when working with the FLASH layout). 
+* [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) (note: works only with official Microsoft VS Code releases)
+* [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) 
+* [CLang-Format](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug)
+* [LinkerScript](https://marketplace.visualstudio.com/items?itemName=ZixuanWang.linkerscript) (note: nt necessary, but nice to have when working with the FLASH layout). 
 
 In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
 
 <p align="center">
   <img width="650" src="https://user-images.githubusercontent.com/72007269/231733697-f4d8dba1-af3f-40ff-aeb0-995bc8e6d077.png">
 </p>
+
+-----------
 
 **NOTE: On some Linux systems VS Code does not have the extension packs available through the extension manager. If that is the case download the .vsix files and import them to VS Code manually as shown below. If not, then go the bottom of the page.**
 
