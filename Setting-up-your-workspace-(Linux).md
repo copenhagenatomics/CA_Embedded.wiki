@@ -1,7 +1,7 @@
 # Setting up your workspace for make based STM32 projects (Linux)
 
 ## Pre-requisites
-* VS Code
+* [VS Code](https://code.visualstudio.com/download)
 * `arm-none-eabi-gcc`: ARM compiler.
     * Arch Linux: `sudo pacman -S arm-none-eabi-gcc`
     * Ubuntu: [Follow this guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-gcc%E2%80%90arm%E2%80%90none%E2%80%90eabi-Ubuntu-(Done-on-22.04))
