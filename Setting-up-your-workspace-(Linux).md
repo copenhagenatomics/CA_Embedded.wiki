@@ -27,7 +27,7 @@ In VS Code the following extensions are needed to be able to run and debug proje
 
 * [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) (note: works only with official Microsoft VS Code releases)
 * [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) 
-* [CLang-Format](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug)
+* [Clang-Format](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug)
 * [LinkerScript](https://marketplace.visualstudio.com/items?itemName=ZixuanWang.linkerscript) (note: nt necessary, but nice to have when working with the FLASH layout). 
 
 In VS Code you can add the extensions by clicking the Extensions tab (red arrow) below and search for the extensions above in the field (green arrow) as shown in the picture below.
