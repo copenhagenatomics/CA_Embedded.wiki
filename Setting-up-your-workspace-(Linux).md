@@ -3,7 +3,7 @@
 ## Pre-requisites
 * [VS Code](https://code.visualstudio.com/download)
 * `arm-none-eabi-gcc`: ARM compiler. Verify version: 14.3.rel1 (as of 12/05/2026)
-    * Arch Linux: `sudo pacman -S arm-none-eabi-gcc`
+    * Arch Linux: `sudo pacman -S arm-none-eabi-gcc` [specific version may be installed using this](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-your-workspace-(WSL)#installing-arm-compiler)
     * Ubuntu: [Follow this guide](https://github.com/copenhagenatomics/CA_Embedded/wiki/Setting-up-gcc%E2%80%90arm%E2%80%90none%E2%80%90eabi-Ubuntu-(Done-on-22.04))
     * Debian: `sudo apt-get install gcc-arm-none-eabi`  
 * `openocd`: for debugging in VS Code.
